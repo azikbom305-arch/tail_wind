@@ -1,0 +1,33 @@
+@mixin Title($width,$height,$color){
+    width: $width;
+    height: $height;
+font-weight: 600;
+font-style: Semibold;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $color;
+margin: 0 auto;
+}
+@mixin Button($color,$background-color){
+     padding: 5px 14px;
+                background-color: $background-color;
+                color: $color;
+}
+.begin{
+    width: 100%;
+    padding: 50px;
+    &_container{
+        &_title{
+            @include Title(542px, 138px, #131313);
+            text-align: center
+        }
+        &_btn{
+            @include Button(white, #2B59FF);
+            display: block;
+            margin: 0 auto;
+            text-align: center;
+            margin-top: 30px;
+        }
+    }
+}

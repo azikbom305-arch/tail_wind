@@ -1,0 +1,47 @@
+@mixin Title($width, $height, $color, $size) {
+    width: $width;
+    height: $height;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: $size;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: $color;
+}
+
+@mixin Text($width, $height, $color) {
+    width: $width;
+    height: $height;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: $color;
+}
+@mixin Button($color,$background-color){
+     padding: 5px 14px;
+                background-color: $background-color;
+                color: $color;
+}
+.sell{
+    width: 100%;
+    padding: 20px;
+    &_container{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        &_content{
+            &_title{
+                @include Title(411px, 98px, 40px, #131313);
+            }
+            &_text{
+                @include Text(450px, 64px, #131313);
+            }
+            &_btn{
+                @include Button(white, #2B59FF);
+                margin-top: 15px;
+            }
+        }
+    }
+}

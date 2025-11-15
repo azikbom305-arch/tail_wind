@@ -1,0 +1,59 @@
+@mixin Title($width, $height, $color, $size) {
+    width: $width;
+    height: $height;
+    font-weight: 600;
+    font-style: bold;
+    font-size: $size;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: $color;
+}
+
+@mixin Text($width, $height, $color) {
+    width: $width;
+    height: $height;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: $color;
+}
+
+.get {
+    width: 100%;
+    padding: 40px;
+    &_container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        &_content {
+            &_title {
+                @include Title(429px, 98px, 40px, #131313);
+            }
+
+            &_text {
+                @include Text(450px, 64px, #131313);
+                margin-bottom: 30px;
+            }
+
+            &_list {
+                display: flex;
+                justify-content:center;
+                align-items: center;
+                list-style: none;
+
+                &_item {
+                    &_title {
+                        @include Title(71px, 32px, 24px, #12141D)
+                    }
+
+                    &_text {
+                        @include Text(70px, 38px, #12141D)
+                    }
+                }
+            }
+        }
+    }
+}

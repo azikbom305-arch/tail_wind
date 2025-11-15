@@ -1,0 +1,59 @@
+@mixin Text($width,$height,$color){
+    width: $width;
+    height: $height;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0px;
+color: $color;
+}
+.footer{
+    width: 100%;
+    &_container{
+        &_list{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+            &_item{
+                &_list{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    list-style: none;
+                    gap: 15px;
+                    &_item{
+                        &_link{
+                            text-decoration: none;
+                            color: black;
+                        }
+                    }
+                }
+            }
+        }
+        &_chiz{
+            margin: 30px 0px;
+        }
+        &_box{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            &_text{
+                @include Text(270px, 19px, #000000B2);
+            }
+            &_right{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 25px;
+                &_text1{
+                @include Text(105px, 19px, #000000B2)
+                }
+                &_text2{
+                @include Text(145px, 19px, #000000B2)
+                }
+            }
+        }
+    }
+}

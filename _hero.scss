@@ -1,0 +1,52 @@
+@mixin Title($width,$height,$color){
+    width: $width;
+    height: $height;
+font-weight: 600;
+font-style: Semibold;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $color;
+margin: 0 auto;
+}
+@mixin Text($width,$height,$color){
+    width: $width;
+    height: $height;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0px;
+color: $color;
+}
+@mixin Button($color,$background-color){
+     padding: 5px 14px;
+                background-color: $background-color;
+                color: $color;
+}
+.hero{
+    width: 100%;
+    margin: 60px 0px;
+    &_container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        &_left{
+            width: 40%;
+            &_title{
+               @include Title(480px,147px, #131313);
+            }
+            &_text{
+                @include Text(450px,64px,#131313);
+                margin: 20px 0px;
+            }
+            &_btn{
+                display: block;
+                @include Button(white,#2B59FF);
+            }
+        }
+        &_right{
+            width: 50%;
+        }
+    }
+}

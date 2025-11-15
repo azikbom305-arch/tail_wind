@@ -1,0 +1,19 @@
+@use "navbar";
+@use "hero";
+@use "exprience";
+@use "live";
+@use "sell";
+@use "get";
+@use "say";
+@use "begin";
+@use "footer";
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
